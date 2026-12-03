@@ -9,12 +9,9 @@ loudly instead of emitting an invalid entry.
 import os
 import sys
 
-SETUP = (
-    "My thumbs staged a walkout after paragraph two and left tiny "
-    "picket signs on the keyboard"
-)
-PUNCHLINE = "so 'k' was the only letter that crossed the line."
-EXCUSE = f"{SETUP}, {PUNCHLINE}"
+SETUP = "Paragraph two made me put my phone face-down like a live grenade"
+PUNCHLINE = "when I picked it back up, 'k' had already escaped."
+EXCUSE = f"{SETUP}; {PUNCHLINE}"
 
 
 def validate(text: str) -> str | None:
